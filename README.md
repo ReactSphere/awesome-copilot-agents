@@ -104,6 +104,7 @@ Agent Skills are portable, version-controlled folders of instructions and resour
 - [Git CLI](https://github.com/ReactSphere/awesome-copilot-agents/tree/main/skills/git-cli/SKILL.md) - Safe Git workflows and troubleshooting.
 - [Issue Triage](https://github.com/ReactSphere/awesome-copilot-agents/tree/main/skills/issue-triage/SKILL.md) - Turn bug reports into actionable work.
 - [Markdown Editor](https://github.com/ReactSphere/awesome-copilot-agents/tree/main/skills/markdown-editor/SKILL.md) - Maintain lint-friendly markdown.
+- [X/Twitter Source Evidence](skills/x-twitter-source-evidence/SKILL.md) - Gather auditable TweetClaw or Xquik source packets before analysis or content planning.
 
 ## MCPs
 
