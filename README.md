@@ -104,6 +104,7 @@ Agent Skills are portable, version-controlled folders of instructions and resour
 - [Git CLI](https://github.com/ReactSphere/awesome-copilot-agents/tree/main/skills/git-cli/SKILL.md) - Safe Git workflows and troubleshooting.
 - [Issue Triage](https://github.com/ReactSphere/awesome-copilot-agents/tree/main/skills/issue-triage/SKILL.md) - Turn bug reports into actionable work.
 - [Markdown Editor](https://github.com/ReactSphere/awesome-copilot-agents/tree/main/skills/markdown-editor/SKILL.md) - Maintain lint-friendly markdown.
+- [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code agent skills for SEO ([seo/](https://github.com/nowork-studio/NotFair/tree/main/seo)), Google Ads ([google-ads/](https://github.com/nowork-studio/NotFair/tree/main/google-ads)), and Meta Ads ([meta-ads/](https://github.com/nowork-studio/NotFair/tree/main/meta-ads)); connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
 - [X/Twitter Source Evidence](skills/x-twitter-source-evidence/SKILL.md) - Gather auditable TweetClaw or Xquik source packets before analysis or content planning.
 
 ## MCPs
