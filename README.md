@@ -63,6 +63,7 @@ Instructions provide Copilot with repository-specific context to improve suggest
 - [GitHub Actions](https://github.com/ReactSphere/awesome-copilot-agents/tree/main/instructions/tools/github-actions/github-actions.instructions.md) - Workflow conventions.
 - [Terraform](https://github.com/ReactSphere/awesome-copilot-agents/tree/main/instructions/tools/infra-as-code/terraform/terraform.instructions.md) - IaC conventions and safety.
 - [Playwright](https://github.com/ReactSphere/awesome-copilot-agents/tree/main/instructions/tools/testing/playwright/playwright.instructions.md) - Browser test stability.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Workflows
 
