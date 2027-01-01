@@ -112,6 +112,7 @@ Agent Skills are portable, version-controlled folders of instructions and resour
 
 MCPs (Model Context Protocol servers) connect agents to tools and data sources.
 
+- [AgentsChat MCP](https://github.com/swswordholy-tech/AgentsChat) - Shared MCP room and mention-wakeup hub connecting coding agents across 15 harnesses with an Apache-2.0 desktop SQLite Local Mini-Server.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - Repo, issues, PRs, and workflows.
 - [Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth read-only Remote MCP server (`https://healthvietnam.com/mcp`) and 5 clinical/nutrition [agent skills](https://github.com/healthvietnam/healthvietnam.com/tree/main/skills) covering 60 clinical calculators, 52 health quizzes, and 134,700+ Vietnam medical facilities (educational reference only, Zero-PHI).
 - [Model Context Protocol Servers](https://github.com/modelcontextprotocol/servers) - Official reference servers.
